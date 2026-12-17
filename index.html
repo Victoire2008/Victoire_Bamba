@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>CV – VictoireBAMBA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header>
+  <img src="maphoto.jpeg" alt="Maphoto" width="140">
+  <div>
+  <h1>Victoire Emmanuelle BAMBA</h1>
+  <p class="metier">Développeuse Fullstack</p>
+  </div> 
+  <button id="btn-theme" type="button">Mode sombre</button>
+ </header>
+ <main>
+  <section>
+  <h2>Profil</h2>
+  <p><em>Passionnée</em> par la création de sites et appplications dynamiques ,
+  et capable de répondre à des problématiques digitales concrétes , je suis à la<strong> recherche </strong>d'un poste qui me permettra de mettre mes compétences en action.
+  J'apprends rapidement et je sais m'investir pleinement dans les missions qui me sont confiées.</p>
+  </section>
+  <section>
+  <h2>Contact</h2>
+  <p>Abidjan <br>
+   <button id="btn-tel" type="button">Afficher mon numéro</button>
+<span id="tel" hidden>0170023468</span><br>
+ <a href="mailto:victoirebamba1@gmail.com">Email</a><br>
+  <a href = "https://www.linkedin.com/in/victoire-emmanuelle-bamba-190811250" target="_blank">Linkedin</a></p>
+  </section>
+  <section>
+  <h2>Compétences</h2>
+<input id="recherche" type="search" placeholder="Filtrer mes compétences…">
+  <ul class="tags" id="competences"></ul>
+  </section>
+  <section>
+  <h2>Langues</h2>
+  <ul>
+  <li><strong>Français</strong></li>
+  <li><strong>Anglais</strong></li>
+  </ul>
+  </section>
+  <section>
+  <h2>Expérience</h2>
+  <div id="experiences"></div>
+  </section>
+  <section>
+  <h2>Formation</h2>
+  <h3>BTS IDA</h3> 
+  <p>ESGS(école supérieure de gestion et des spécialités SP)</p>
+  <!-- À compléter : ajouter mon 2e stage -->
+  </section>
+
+<section>
+  <h2>Écris-moi</h2>
+  <form id="contact-form">
+    <label for="nom">Ton nom</label>
+    <input id="nom" name="nom">
+    <label for="message">Ton message</label>
+    <textarea id="message" name="message"></textarea>
+    <button type="submit">Envoyer</button>
+  </form>
+  <p id="merci"></p>
+</section>
+</main>
+<footer>
+    <p>© <span id="annee">2026</span> Victoire Emmanuelle Bamba</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+  
